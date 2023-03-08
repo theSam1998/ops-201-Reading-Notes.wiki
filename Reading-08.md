@@ -10,3 +10,4 @@
 - 
 - 
 will continue to work after class
+notes: can be useful for automation process, as a .reg file can be saved to automatically apply preferred configurations to a new device or network of devices.
