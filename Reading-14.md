@@ -6,6 +6,6 @@
 - Malware is a bit like an invasive species: it does exactly what it is designed to do, entering an ecosystem and causing havoc among the native wildlife, sucking up resources and evading predation, or even taking out vital species entirely in the case of some species (looking at you pikeminnow, the Worms of the fish world). It may or may not duplicate itself heavily into existing networks, like the spread of smallmouth bass along the Colorado river, or zebra mussels into every freshwater body they can find their way into. Overall, it is vital to have the same passion for eliminating and preventing the spread of malware in our industry environments that we have for eliminating invasive species in our local ecosystems.
 ---
 ## Things I want to know more about:
-- 
-- 
-- 
+- with such powerful security settings in place by default on most modern systems, what are the most common malware threats in the industry today? I feel I hear more about zero day exploits than anything else.
+- Is Windows defender/firewall really enough, or is there more we can do as individual users to completely lock down our pcs against malicious actors?
+- How do cybersecurity professionals respond in the event of a large scale malware infection/cybersecurity attack? What do some of the defensive actions we take look like?
